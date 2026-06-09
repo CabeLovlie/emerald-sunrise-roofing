@@ -1,0 +1,98 @@
+---
+// No props needed
+---
+
+<div class="relative w-full aspect-[4/3] border-l-2 border-esr-green overflow-hidden">
+  <!-- Images -->
+  <div id="carousel-track" class="relative w-full h-full">
+    <img src="/images/esr_01.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-100 transition-opacity duration-700" data-index="0" />
+    <img src="/images/esr_02.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-index="1" />
+    <img src="/images/esr_03.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-index="2" />
+    <img src="/images/esr_04.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-index="3" />
+    <img src="/images/esr_05.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-index="4" />
+    <img src="/images/esr_06.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-index="5" />
+    <img src="/images/esr_07.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-index="6" />
+    <img src="/images/esr_08.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-index="7" />
+    <img src="/images/esr_09.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-index="8" />
+    <img src="/images/esr_10.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-index="9" />
+    <img src="/images/esr_11.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-index="10" />
+    <img src="/images/esr_12.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-index="11" />
+    <img src="/images/esr_13.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-index="12" />
+    <img src="/images/esr_14.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-index="13" />
+    <img src="/images/esr_15.webp" alt="Roofing work by Emerald Sunrise Roofing" class="carousel-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700" data-index="14" />
+  </div>
+
+  <!-- Dark overlay to blend with dark theme -->
+  <div class="absolute inset-0 bg-esr-bg opacity-20 pointer-events-none"></div>
+
+  <!-- Dot indicators -->
+  <div class="absolute bottom-3 left-0 right-0 flex justify-center gap-1.5 z-10">
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-esr-green opacity-100 transition-opacity" data-dot="0"></button>
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white opacity-30 transition-opacity" data-dot="1"></button>
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white opacity-30 transition-opacity" data-dot="2"></button>
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white opacity-30 transition-opacity" data-dot="3"></button>
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white opacity-30 transition-opacity" data-dot="4"></button>
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white opacity-30 transition-opacity" data-dot="5"></button>
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white opacity-30 transition-opacity" data-dot="6"></button>
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white opacity-30 transition-opacity" data-dot="7"></button>
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white opacity-30 transition-opacity" data-dot="8"></button>
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white opacity-30 transition-opacity" data-dot="9"></button>
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white opacity-30 transition-opacity" data-dot="10"></button>
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white opacity-30 transition-opacity" data-dot="11"></button>
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white opacity-30 transition-opacity" data-dot="12"></button>
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white opacity-30 transition-opacity" data-dot="13"></button>
+    <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white opacity-30 transition-opacity" data-dot="14"></button>
+  </div>
+
+  <!-- Photo counter badge -->
+  <div class="absolute top-3 right-3 bg-esr-bg bg-opacity-70 border border-esr-gray-dark px-2 py-1 z-10">
+    <span id="carousel-counter" class="font-mono text-xs text-esr-gray-mid">01 / 15</span>
+  </div>
+</div>
+
+<script>
+  const slides = document.querySelectorAll('.carousel-slide');
+  const dots = document.querySelectorAll('.carousel-dot');
+  const counter = document.getElementById('carousel-counter');
+  let current = 0;
+  let timer: ReturnType<typeof setInterval>;
+
+  function goTo(index: number) {
+    slides[current].classList.remove('opacity-100');
+    slides[current].classList.add('opacity-0');
+    dots[current].classList.remove('bg-esr-green', 'opacity-100');
+    dots[current].classList.add('bg-white', 'opacity-30');
+
+    current = index;
+
+    slides[current].classList.remove('opacity-0');
+    slides[current].classList.add('opacity-100');
+    dots[current].classList.remove('bg-white', 'opacity-30');
+    dots[current].classList.add('bg-esr-green', 'opacity-100');
+
+    const num = String(current + 1).padStart(2, '0');
+    if (counter) counter.textContent = `${num} / 15`;
+  }
+
+  function next() {
+    goTo((current + 1) % slides.length);
+  }
+
+  function startTimer() {
+    timer = setInterval(next, 3500);
+  }
+
+  function resetTimer() {
+    clearInterval(timer);
+    startTimer();
+  }
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => {
+      goTo(i);
+      resetTimer();
+    });
+  });
+
+  startTimer();
+</script>

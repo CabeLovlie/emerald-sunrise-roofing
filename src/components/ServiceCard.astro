@@ -22,7 +22,7 @@ const iconMap: Record<string, any> = {
 const IconComponent = iconMap[icon];
 ---
 
-<div class="bg-esr-surface border-l-2 border-esr-green p-6 hover:border-esr-green-light hover:bg-esr-surface-alt transition-colors">
+<div class="bg-esr-surface border-l-2 border-esr-green p-6 hover:border-esr-green-light hover:bg-esr-surface-alt transition-colors rounded-none">
   {IconComponent && <IconComponent class="w-7 h-7 text-esr-green mb-4" />}
   <h3 class="font-display font-bold uppercase text-white text-lg mb-3">{title}</h3>
   <p class="font-body text-esr-gray-light text-sm leading-relaxed">{description}</p>
