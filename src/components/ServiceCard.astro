@@ -1,0 +1,29 @@
+---
+import { Wrench, Droplets, TriangleAlert, Zap, BadgeCheck, Home, MessageCircle } from '@lucide/astro';
+
+interface Props {
+  title: string;
+  description: string;
+  icon: string;
+}
+
+const { title, description, icon } = Astro.props;
+
+const iconMap: Record<string, any> = {
+  Wrench,
+  Droplets,
+  TriangleAlert,
+  Zap,
+  BadgeCheck,
+  Home,
+  MessageCircle,
+};
+
+const IconComponent = iconMap[icon];
+---
+
+<div class="bg-esr-surface border-l-2 border-esr-green p-6 hover:border-esr-green-light hover:bg-esr-surface-alt transition-colors">
+  {IconComponent && <IconComponent class="w-7 h-7 text-esr-green mb-4" />}
+  <h3 class="font-display font-bold uppercase text-white text-lg mb-3">{title}</h3>
+  <p class="font-body text-esr-gray-light text-sm leading-relaxed">{description}</p>
+</div>

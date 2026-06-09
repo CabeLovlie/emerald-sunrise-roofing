@@ -1,0 +1,113 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CtaStrip from '../components/CtaStrip.astro';
+import { MapPin } from '@lucide/astro';
+
+const cities = [
+  { name: 'Federal Way', homeBase: true },
+  { name: 'Auburn' },
+  { name: 'Kent' },
+  { name: 'Renton' },
+  { name: 'Burien' },
+  { name: 'SeaTac' },
+  { name: 'Tukwila' },
+  { name: 'Des Moines' },
+  { name: 'Normandy Park' },
+  { name: 'Milton' },
+  { name: 'Edgewood' },
+  { name: 'Pacific' },
+  { name: 'Algona' },
+  { name: 'Black Diamond' },
+  { name: 'Covington' },
+  { name: 'Maple Valley' },
+];
+---
+
+<BaseLayout
+  title="Service Area | Emerald Sunrise Roofing Federal Way WA"
+  description="Emerald Sunrise Roofing serves Federal Way and South King County — Auburn, Kent, Renton, Burien, SeaTac, Tukwila, Des Moines, and surrounding areas."
+  canonical="https://emeraldsunriseroofing.netlify.app/service-area"
+>
+  <!-- Page Hero -->
+  <section class="py-20 bg-esr-surface">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex items-center gap-3 mb-4">
+        <span class="block w-8 border-t border-esr-green"></span>
+        <span class="font-mono text-xs text-esr-green tracking-widest uppercase">Service Area</span>
+      </div>
+      <h1 class="font-display font-bold uppercase text-white text-5xl lg:text-6xl mb-6">
+        We Serve Federal Way and King County
+      </h1>
+      <p class="font-body text-esr-gray-light text-lg max-w-2xl">
+        Based in Federal Way, WA — serving the entire South King County area.
+      </p>
+    </div>
+  </section>
+
+  <!-- Cities Grid -->
+  <section class="py-20 bg-esr-bg">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        {cities.map((city) => (
+          <div class="flex items-center gap-3 bg-esr-surface border border-esr-gray-dark p-4">
+            <MapPin class="w-4 h-4 text-esr-green shrink-0" />
+            <span class="font-body text-sm text-esr-gray-light">{city.name}</span>
+            {city.homeBase && (
+              <span class="ml-auto bg-esr-green text-white font-mono text-xs px-2 py-0.5 whitespace-nowrap">
+                HOME BASE
+              </span>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Local Copy Block -->
+  <section class="py-20 bg-esr-surface-alt">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+        <!-- Left -->
+        <div>
+          <h2 class="font-display font-bold uppercase text-white text-4xl lg:text-5xl mb-6">
+            Federal Way's Wet Season Is Long
+          </h2>
+          <div class="space-y-4 font-body text-esr-gray-light text-base leading-relaxed">
+            <p>
+              October through April, South King County gets hammered. Heavy rain, windstorms, and the kind of sustained moisture that turns moss from a nuisance into a roofing problem. We know this climate — we work in it every day.
+            </p>
+            <p>
+              Local experience matters. A roofer who knows Federal Way understands the specific drainage challenges, the tree coverage, the home construction styles from the 80s and 90s that are showing their age right now. We're not running routes from Seattle — this is our backyard.
+            </p>
+            <p>
+              When we inspect your roof, we know what to look for: moss root damage in the shingles, failed pipe boot flashings from freeze-thaw cycles, lifted ridge caps from last winter's windstorm. We've seen all of it. We fix all of it.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Stat Blocks -->
+        <div class="flex flex-col gap-8">
+          <div class="border-l-2 border-esr-green pl-6">
+            <div class="font-display text-6xl font-bold text-esr-green leading-none mb-1">8+</div>
+            <div class="font-mono text-xs text-esr-gray-mid tracking-widest uppercase">Years Serving South King County</div>
+          </div>
+          <div class="border-l-2 border-esr-green pl-6">
+            <div class="font-display text-6xl font-bold text-esr-green leading-none mb-1">19</div>
+            <div class="font-mono text-xs text-esr-gray-mid tracking-widest uppercase">Five-Star Google Reviews</div>
+          </div>
+          <div class="border-l-2 border-esr-green pl-6">
+            <div class="font-display text-4xl font-bold text-esr-green leading-none mb-1">King County</div>
+            <div class="font-mono text-xs text-esr-gray-mid tracking-widest uppercase">Licensed &amp; Insured</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CtaStrip
+    headline="In Our Service Area?"
+    subtext="Get a free estimate — we'll come to you."
+    buttonText="REQUEST ESTIMATE"
+    buttonHref="/estimate"
+  />
+</BaseLayout>

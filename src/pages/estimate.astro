@@ -1,0 +1,108 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CtaStrip from '../components/CtaStrip.astro';
+import { BadgeCheck } from '@lucide/astro';
+---
+
+<BaseLayout
+  title="Free Estimate | Emerald Sunrise Roofing Federal Way WA"
+  description="Get a free roof estimate from Emerald Sunrise Roofing. No obligation, no pressure. Video inspection included. Serving Federal Way and South King County."
+  canonical="https://emeraldsunriseroofing.netlify.app/estimate"
+>
+  <!-- Page Hero -->
+  <section class="py-20 bg-esr-surface">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex items-center gap-3 mb-4">
+        <span class="block w-8 border-t border-esr-green"></span>
+        <span class="font-mono text-xs text-esr-green tracking-widest uppercase">Free Estimate</span>
+      </div>
+      <h1 class="font-display font-bold uppercase text-white text-5xl lg:text-6xl mb-6">
+        Get a Free Roof Estimate
+      </h1>
+      <p class="font-body text-esr-gray-light text-lg max-w-2xl">
+        No obligation. No pressure. Alvaro will assess your roof, document it on video, and give you an honest recommendation.
+      </p>
+    </div>
+  </section>
+
+  <!-- Two-column layout -->
+  <section class="py-16 bg-esr-bg">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- Left: Contact Methods -->
+        <div class="bg-esr-surface-alt border border-esr-gray-dark p-8">
+          <h3 class="font-display font-medium uppercase text-white text-xl mb-6">Call or Text</h3>
+          <a
+            href="tel:2533948410"
+            class="font-mono text-2xl text-esr-green hover:text-esr-green-light transition-colors block mb-8"
+          >
+            (253) 394-8410
+          </a>
+
+          <div class="border-t border-esr-gray-dark mb-6"></div>
+
+          <h3 class="font-display font-medium uppercase text-white text-xl mb-4">Email</h3>
+          <a
+            href="mailto:info@emeraldsunriseroofing.us"
+            class="font-mono text-sm text-esr-green hover:text-esr-green-light transition-colors block mb-8 break-all"
+          >
+            info@emeraldsunriseroofing.us
+          </a>
+
+          <div class="border-t border-esr-gray-dark mb-6"></div>
+
+          <h3 class="font-display font-medium uppercase text-white text-xl mb-4">Hours</h3>
+          <div class="space-y-2 mb-6">
+            <div class="flex justify-between">
+              <span class="font-body text-sm text-esr-gray-light">Mon&ndash;Fri</span>
+              <span class="font-body text-sm text-esr-gray-light">8:00 AM &ndash; 7:00 PM</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="font-body text-sm text-esr-gray-light">Saturday</span>
+              <span class="font-body text-sm text-esr-gray-light">8:00 AM &ndash; 7:00 PM</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="font-body text-sm text-esr-gray-light">Sunday</span>
+              <span class="font-body text-sm text-esr-gray-mid">Closed</span>
+            </div>
+          </div>
+          <p class="font-mono text-xs text-esr-gray-mid">Response time is typically same-day</p>
+        </div>
+
+        <!-- Right: What To Expect -->
+        <div class="bg-esr-bg">
+          <h3 class="font-display font-medium uppercase text-white text-xl mb-8">What Happens When You Call</h3>
+          <ol class="flex flex-col gap-6">
+            <li class="flex items-start gap-4">
+              <BadgeCheck class="w-5 h-5 text-esr-green shrink-0 mt-0.5" />
+              <span class="font-body text-esr-gray-light text-base">We schedule a time that works for you</span>
+            </li>
+            <li class="flex items-start gap-4">
+              <BadgeCheck class="w-5 h-5 text-esr-green shrink-0 mt-0.5" />
+              <span class="font-body text-esr-gray-light text-base">Alvaro inspects your roof on video</span>
+            </li>
+            <li class="flex items-start gap-4">
+              <BadgeCheck class="w-5 h-5 text-esr-green shrink-0 mt-0.5" />
+              <span class="font-body text-esr-gray-light text-base">You receive a full written report</span>
+            </li>
+            <li class="flex items-start gap-4">
+              <BadgeCheck class="w-5 h-5 text-esr-green shrink-0 mt-0.5" />
+              <span class="font-body text-esr-gray-light text-base">We present honest options — repair or replace</span>
+            </li>
+            <li class="flex items-start gap-4">
+              <BadgeCheck class="w-5 h-5 text-esr-green shrink-0 mt-0.5" />
+              <span class="font-body text-esr-gray-light text-base">No pressure, no obligation</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CtaStrip
+    headline="Questions Before You Call?"
+    subtext="Text us at (253) 394-8410 — we respond fast."
+    buttonText="CALL NOW"
+    buttonHref="tel:2533948410"
+  />
+</BaseLayout>

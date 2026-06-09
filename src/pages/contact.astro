@@ -1,0 +1,89 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CtaStrip from '../components/CtaStrip.astro';
+import { Phone, MessageCircle, MapPin } from '@lucide/astro';
+---
+
+<BaseLayout
+  title="Contact | Emerald Sunrise Roofing Federal Way WA"
+  description="Contact Emerald Sunrise Roofing in Federal Way, WA. Call or text (253) 394-8410. Same-day response. Free estimates."
+  canonical="https://emeraldsunriseroofing.netlify.app/contact"
+>
+  <!-- Page Hero -->
+  <section class="py-20 bg-esr-surface">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex items-center gap-3 mb-4">
+        <span class="block w-8 border-t border-esr-green"></span>
+        <span class="font-mono text-xs text-esr-green tracking-widest uppercase">Contact</span>
+      </div>
+      <h1 class="font-display font-bold uppercase text-white text-5xl lg:text-6xl mb-6">
+        Get In Touch
+      </h1>
+    </div>
+  </section>
+
+  <!-- Three-column Info Grid -->
+  <section class="py-16 bg-esr-bg">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-esr-surface-alt border border-esr-gray-dark p-8">
+          <Phone class="w-6 h-6 text-esr-green mb-4" />
+          <a
+            href="tel:2533948410"
+            class="font-mono text-lg text-esr-green hover:text-esr-green-light transition-colors block mb-3"
+          >
+            (253) 394-8410
+          </a>
+          <p class="font-body text-sm text-esr-gray-mid">Call or text — we respond fast</p>
+        </div>
+
+        <div class="bg-esr-surface-alt border border-esr-gray-dark p-8">
+          <MessageCircle class="w-6 h-6 text-esr-green mb-4" />
+          <a
+            href="mailto:info@emeraldsunriseroofing.us"
+            class="font-mono text-sm text-esr-green hover:text-esr-green-light transition-colors block mb-3 break-all"
+          >
+            info@emeraldsunriseroofing.us
+          </a>
+          <p class="font-body text-sm text-esr-gray-mid">Typically same-day response</p>
+        </div>
+
+        <div class="bg-esr-surface-alt border border-esr-gray-dark p-8">
+          <MapPin class="w-6 h-6 text-esr-green mb-4" />
+          <p class="font-mono text-sm text-esr-gray-light block mb-3">Federal Way, WA 98023</p>
+          <p class="font-body text-sm text-esr-gray-mid">Serving South King County</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours Block -->
+  <section class="py-12 bg-esr-bg">
+    <div class="max-w-6xl mx-auto px-6 flex justify-center">
+      <div class="bg-esr-surface border border-esr-gray-dark p-8 max-w-md w-full">
+        <h3 class="font-display font-medium uppercase text-white text-xl mb-6">Business Hours</h3>
+        <div class="space-y-3">
+          <div class="flex justify-between items-center">
+            <span class="font-body text-sm text-esr-gray-light">Mon&ndash;Fri</span>
+            <span class="font-mono text-sm text-esr-green">8:00 AM &ndash; 7:00 PM</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="font-body text-sm text-esr-gray-light">Saturday</span>
+            <span class="font-mono text-sm text-esr-green">8:00 AM &ndash; 7:00 PM</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="font-body text-sm text-esr-gray-light">Sunday</span>
+            <span class="font-mono text-sm text-esr-gray-mid">Closed</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CtaStrip
+    headline="Ready to Get Started?"
+    subtext="Call for a free estimate — no pressure, no obligation."
+    buttonText="CALL (253) 394-8410"
+    buttonHref="tel:2533948410"
+  />
+</BaseLayout>

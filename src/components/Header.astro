@@ -1,0 +1,99 @@
+---
+const navLinks = [
+  { label: 'Home', href: '/' },
+  { label: 'Services', href: '/services' },
+  { label: 'Reviews', href: '/reviews' },
+  { label: 'Service Area', href: '/service-area' },
+  { label: 'Contact', href: '/contact' },
+];
+---
+
+<header class="sticky top-0 z-50 bg-esr-bg border-b border-esr-gray-dark">
+  <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
+    <!-- Logo -->
+    <a href="/" class="flex items-center shrink-0">
+      <img src="/logo.png" alt="Emerald Sunrise Roofing" class="h-12 w-auto" />
+    </a>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden md:flex items-center gap-8">
+      {navLinks.map((link) => (
+        <a
+          href={link.href}
+          class="font-body text-sm font-medium text-esr-gray-light hover:text-white transition-colors"
+        >
+          {link.label}
+        </a>
+      ))}
+    </nav>
+
+    <!-- Desktop CTA -->
+    <a
+      href="/estimate"
+      class="hidden md:inline-block bg-esr-green text-white font-display font-bold uppercase tracking-wider text-sm px-5 py-2.5 rounded-none hover:bg-esr-green-light transition-colors"
+    >
+      Get Free Estimate
+    </a>
+
+    <!-- Mobile Hamburger -->
+    <button
+      id="mobile-menu-btn"
+      class="md:hidden flex flex-col gap-1.5 p-2"
+      aria-label="Open menu"
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+    >
+      <span class="block w-6 h-0.5 bg-esr-gray-light transition-all" id="ham-1"></span>
+      <span class="block w-6 h-0.5 bg-esr-gray-light transition-all" id="ham-2"></span>
+      <span class="block w-6 h-0.5 bg-esr-gray-light transition-all" id="ham-3"></span>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div
+    id="mobile-menu"
+    class="hidden md:hidden bg-esr-bg border-t border-esr-gray-dark"
+  >
+    <nav class="max-w-6xl mx-auto px-6 py-6 flex flex-col gap-4">
+      {navLinks.map((link) => (
+        <a
+          href={link.href}
+          class="font-body text-base font-medium text-esr-gray-light hover:text-white transition-colors py-1"
+        >
+          {link.label}
+        </a>
+      ))}
+      <a
+        href="/estimate"
+        class="mt-2 inline-block bg-esr-green text-white font-display font-bold uppercase tracking-wider text-sm px-5 py-3 rounded-none hover:bg-esr-green-light transition-colors text-center"
+      >
+        Get Free Estimate
+      </a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const btn = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  const ham1 = document.getElementById('ham-1');
+  const ham2 = document.getElementById('ham-2');
+  const ham3 = document.getElementById('ham-3');
+
+  btn?.addEventListener('click', () => {
+    const isOpen = menu?.classList.contains('hidden') === false;
+    if (isOpen) {
+      menu?.classList.add('hidden');
+      btn.setAttribute('aria-expanded', 'false');
+      ham1?.classList.remove('rotate-45', 'translate-y-2');
+      ham2?.classList.remove('opacity-0');
+      ham3?.classList.remove('-rotate-45', '-translate-y-2');
+    } else {
+      menu?.classList.remove('hidden');
+      btn.setAttribute('aria-expanded', 'true');
+      ham1?.classList.add('rotate-45', 'translate-y-2');
+      ham2?.classList.add('opacity-0');
+      ham3?.classList.add('-rotate-45', '-translate-y-2');
+    }
+  });
+</script>

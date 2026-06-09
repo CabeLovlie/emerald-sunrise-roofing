@@ -1,0 +1,114 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ReviewCard from '../components/ReviewCard.astro';
+import CtaStrip from '../components/CtaStrip.astro';
+---
+
+<BaseLayout
+  title="Customer Reviews | Emerald Sunrise Roofing Federal Way WA"
+  description="19 five-star Google reviews for Emerald Sunrise Roofing in Federal Way, WA. Read what our customers say about their experience."
+  canonical="https://emeraldsunriseroofing.netlify.app/reviews"
+>
+  <!-- Page Hero -->
+  <section class="py-20 bg-esr-surface">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex items-center gap-3 mb-4">
+        <span class="block w-8 border-t border-esr-green"></span>
+        <span class="font-mono text-xs text-esr-green tracking-widest uppercase">Reviews</span>
+      </div>
+      <h1 class="font-display font-bold uppercase text-white text-5xl lg:text-6xl mb-6">
+        19 Five-Star Reviews
+      </h1>
+      <p class="font-body text-esr-gray-light text-lg max-w-2xl mb-8">
+        Every review on Google. All five stars. All earned.
+      </p>
+      <div class="flex items-center gap-6">
+        <span class="text-esr-gold text-2xl tracking-wide">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <span class="font-mono text-4xl text-white font-medium">5.0</span>
+        <span class="font-mono text-xs text-esr-gray-mid">19 reviews on Google</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Grid -->
+  <section class="py-20 bg-esr-bg">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <ReviewCard
+          name="Federal Way Homeowner"
+          text="Alvaro and his crew replaced our roof in one day. Clean work, no mess left behind, and the price was fair. Highly recommend."
+          date="Federal Way, 2026"
+        />
+        <ReviewCard
+          name="Federal Way Homeowner"
+          text="The video inspection blew me away. I could see exactly where the leak was coming from. No other roofer I've talked to does that."
+          date="Federal Way, 2025"
+        />
+        <ReviewCard
+          name="Kent Homeowner"
+          text="Called about an emergency leak during a storm. They were responsive, honest about what they could do same-day, and fixed it properly the next morning."
+          date="Kent, 2025"
+        />
+        <ReviewCard
+          name="Google User"
+          text="Alvaro/Emerald Sunrise Roofing is definitely a dying breed of contractors: a combination of quality, integrity, impeccable customer service and excellent price."
+          date="April 2026"
+        />
+        <ReviewCard
+          name="Auburn Homeowner"
+          text="Got three quotes. Emerald Sunrise was the most transparent about what I actually needed. Ended up being a repair, not a replacement — saved me thousands."
+          date="Auburn, 2025"
+        />
+        <ReviewCard
+          name="Federal Way Homeowner"
+          text="New gutters look great and were installed faster than I expected. The crew was professional and respectful of the property."
+          date="Federal Way, 2025"
+        />
+        <ReviewCard
+          name="Federal Way Homeowner"
+          text="My roof was replaced in a day, and I couldn't be happier. Fast, professional, affordable."
+          date="Federal Way, 2025"
+        />
+        <ReviewCard
+          name="Tacoma Homeowner"
+          text="Honest assessment, fair price, quality work. What more do you want from a roofer?"
+          date="Tacoma, 2025"
+        />
+        <ReviewCard
+          name="Federal Way Homeowner"
+          text="Would not hesitate to recommend Alvaro to anyone in the area who needs roofing work done right."
+          date="Federal Way, 2026"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Verification Block -->
+  <section class="py-12 bg-esr-bg">
+    <div class="max-w-6xl mx-auto px-6 flex justify-center">
+      <div class="bg-esr-surface-alt border border-esr-gray-dark p-8 text-center max-w-md w-full">
+        <p class="font-body text-esr-gray-mid text-sm mb-4">These reviews are verified on Google Maps</p>
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <span class="text-esr-gold text-xl">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span class="font-mono text-2xl text-white">5.0</span>
+          <span class="font-mono text-xs text-esr-gray-mid">&middot; 19 reviews</span>
+        </div>
+        <a
+          href="https://www.google.com/maps/search/Emerald+Sunrise+Roofing+Federal+Way+WA"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-body text-sm text-esr-green hover:text-esr-green-light transition-colors"
+        >
+          See our Google profile &rarr;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <CtaStrip
+    headline="Join Our Customers"
+    subtext="Free estimate. Honest assessment. No pressure."
+    buttonText="GET YOUR FREE ESTIMATE"
+    buttonHref="/estimate"
+  />
+</BaseLayout>

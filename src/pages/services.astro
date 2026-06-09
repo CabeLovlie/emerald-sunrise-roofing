@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import CtaStrip from '../components/CtaStrip.astro';
+---
+
+<BaseLayout
+  title="Roofing Services | Emerald Sunrise Roofing Federal Way WA"
+  description="Roof replacement, repair, video inspections, gutter services, skylights, and emergency repairs in Federal Way and South King County."
+  canonical="https://emeraldsunriseroofing.netlify.app/services"
+>
+  <!-- Page Hero -->
+  <section class="py-20 bg-esr-surface">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex items-center gap-3 mb-4">
+        <span class="block w-8 border-t border-esr-green"></span>
+        <span class="font-mono text-xs text-esr-green tracking-widest uppercase">Services</span>
+      </div>
+      <h1 class="font-display font-bold uppercase text-white text-5xl lg:text-6xl mb-6">
+        Everything Your Roof Needs
+      </h1>
+      <p class="font-body text-esr-gray-light text-lg max-w-2xl">
+        From a single repair to a full replacement — we bring the same video-documented transparency to every job.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="py-20 bg-esr-bg">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <ServiceCard
+          title="Roof Replacement"
+          description="Full tear-off and replacement. We document every layer on video so you understand exactly what was wrong and what we fixed."
+          icon="Home"
+        />
+        <ServiceCard
+          title="Roof Repair"
+          description="Leaks, storm damage, wind uplift, missing shingles. Quick, honest assessment — we won't recommend replacement if a repair will do."
+          icon="Wrench"
+        />
+        <ServiceCard
+          title="Roof Inspection"
+          description="Video inspection with a written report. No guesswork, no vague 'you need a new roof' — you see exactly what we find."
+          icon="MessageCircle"
+        />
+        <ServiceCard
+          title="Gutter Services"
+          description="Installation, repair, and cleaning. Federal Way's rain season is long — proper gutters protect your foundation, siding, and landscaping."
+          icon="Droplets"
+        />
+        <ServiceCard
+          title="Skylight Services"
+          description="Installation and repair for all skylight types. Properly flashed and sealed for the Pacific Northwest climate."
+          icon="Zap"
+        />
+        <ServiceCard
+          title="Emergency Repairs"
+          description="If your roof is leaking now, call us. We respond quickly and stop the damage before it spreads into your home's interior."
+          icon="TriangleAlert"
+        />
+      </div>
+    </div>
+  </section>
+
+  <CtaStrip
+    headline="Not Sure What You Need?"
+    subtext="Start with a free video inspection. We'll show you exactly what's going on."
+    buttonText="BOOK FREE INSPECTION"
+    buttonHref="/estimate"
+  />
+</BaseLayout>

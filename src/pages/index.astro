@@ -1,0 +1,151 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroSection from '../components/HeroSection.astro';
+import TrustBar from '../components/TrustBar.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import ReviewCard from '../components/ReviewCard.astro';
+import CtaStrip from '../components/CtaStrip.astro';
+import { BadgeCheck } from '@lucide/astro';
+---
+
+<BaseLayout
+  title="Emerald Sunrise Roofing | Roofing Contractor Federal Way WA"
+  description="Emerald Sunrise Roofing — Federal Way's trusted roofing contractor since 2017. Roof replacement, repair, gutters, skylights, and video inspections. Free estimates."
+  canonical="https://emeraldsunriseroofing.netlify.app/"
+>
+  <HeroSection />
+  <TrustBar />
+
+  <!-- Services Preview -->
+  <section class="py-20 bg-esr-bg">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="mb-12">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="block w-8 border-t border-esr-green"></span>
+          <span class="font-mono text-xs text-esr-green tracking-widest uppercase">What We Do</span>
+        </div>
+        <h2 class="font-display font-bold uppercase text-white text-4xl lg:text-5xl mb-4">
+          Full-Service Roofing for the Pacific Northwest
+        </h2>
+        <p class="font-body text-esr-gray-light text-lg max-w-2xl">
+          From moss-covered repairs to full roof replacements — we handle everything your Federal Way home demands.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+        <ServiceCard
+          title="Roof Replacement"
+          description="Full tear-off and replacement with quality materials. We protect your home before, during, and after the job."
+          icon="Home"
+        />
+        <ServiceCard
+          title="Roof Repair"
+          description="Leaks, storm damage, missing shingles — diagnosed on video so you see exactly what we find."
+          icon="Wrench"
+        />
+        <ServiceCard
+          title="Gutter Services"
+          description="Installation, repair, and cleaning. Proper drainage starts at the roofline."
+          icon="Droplets"
+        />
+      </div>
+
+      <a href="/services" class="font-body text-sm font-medium text-esr-green hover:text-esr-green-light transition-colors">
+        See all services &rarr;
+      </a>
+    </div>
+  </section>
+
+  <!-- Video Inspection Callout -->
+  <section class="py-20 bg-esr-surface-alt">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <span class="block w-8 border-t border-esr-green"></span>
+            <span class="font-mono text-xs text-esr-green tracking-widest uppercase">Our Difference</span>
+          </div>
+          <h2 class="font-display font-bold uppercase text-white text-4xl lg:text-5xl mb-6">
+            You See Everything We See
+          </h2>
+          <p class="font-body text-esr-gray-light text-base leading-relaxed mb-8">
+            Most roofers ask you to trust their word. We put a camera on your roof. Our video inspection process shows you exactly what's damaged, where it is, and why — before we ask you to sign anything.
+          </p>
+          <ul class="flex flex-col gap-4 mb-10">
+            <li class="flex items-start gap-3">
+              <BadgeCheck class="w-5 h-5 text-esr-green shrink-0 mt-0.5" />
+              <span class="font-body text-esr-gray-light text-sm">Full video documentation of every inspection</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <BadgeCheck class="w-5 h-5 text-esr-green shrink-0 mt-0.5" />
+              <span class="font-body text-esr-gray-light text-sm">Detailed written report with clear solutions</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <BadgeCheck class="w-5 h-5 text-esr-green shrink-0 mt-0.5" />
+              <span class="font-body text-esr-gray-light text-sm">No surprises, no pressure</span>
+            </li>
+          </ul>
+          <a
+            href="/estimate"
+            class="inline-block bg-esr-green text-white font-display font-bold uppercase tracking-wider px-8 py-4 rounded-none hover:bg-esr-green-light transition-colors"
+          >
+            Get Your Free Inspection
+          </a>
+        </div>
+
+        <div class="hidden lg:block">
+          <div class="font-display text-8xl font-bold text-esr-green leading-none mb-2">100%</div>
+          <div class="font-mono text-xs text-esr-gray-mid tracking-widest uppercase mb-6">Transparent</div>
+          <div class="border-t border-esr-gray-dark mb-6"></div>
+          <p class="font-body text-esr-gray-light text-base leading-relaxed">
+            Every job starts with a video roof inspection
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Preview -->
+  <section class="py-20 bg-esr-bg">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="mb-12">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="block w-8 border-t border-esr-green"></span>
+          <span class="font-mono text-xs text-esr-green tracking-widest uppercase">What Customers Say</span>
+        </div>
+        <h2 class="font-display font-bold uppercase text-white text-4xl lg:text-5xl mb-4">
+          19 Five-Star Reviews
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+        <ReviewCard
+          name="Google User"
+          text="Alvaro/Emerald Sunrise Roofing is definitely a dying breed of contractors: a combination of quality, integrity, impeccable customer service and excellent price. His crew was prompt, fast, and left everything clean."
+          date="April 2026"
+        />
+        <ReviewCard
+          name="Federal Way Homeowner"
+          text="Emerald Sunrise Roofing was fast, professional, and affordable! My roof was replaced in a day, and I couldn't be happier!"
+          date="2025"
+        />
+        <ReviewCard
+          name="Federal Way Homeowner"
+          text="Their video inspection helped me understand exactly what my roof needed. Clear, honest, no pressure. Would absolutely recommend."
+          date="2025"
+        />
+      </div>
+
+      <a href="/reviews" class="font-body text-sm font-medium text-esr-green hover:text-esr-green-light transition-colors">
+        Read all 19 reviews &rarr;
+      </a>
+    </div>
+  </section>
+
+  <CtaStrip
+    headline="Ready for a Free Estimate?"
+    subtext="No pressure. No guesswork. Just an honest look at your roof."
+    buttonText="GET STARTED"
+    buttonHref="/estimate"
+  />
+</BaseLayout>

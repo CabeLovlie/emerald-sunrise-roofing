@@ -1,0 +1,18 @@
+---
+interface Props {
+  name: string;
+  text: string;
+  date: string;
+}
+
+const { name, text, date } = Astro.props;
+---
+
+<div class="bg-esr-surface border-l-2 border-esr-green p-6">
+  <div class="text-esr-gold text-base mb-3 tracking-wide">★★★★★</div>
+  <p class="font-body text-esr-gray-light text-sm leading-relaxed italic mb-4">"{text}"</p>
+  <div class="flex items-center justify-between gap-4">
+    <span class="font-body font-semibold text-white text-sm">{name}</span>
+    <span class="font-mono text-xs text-esr-gray-mid">{date}</span>
+  </div>
+</div>
