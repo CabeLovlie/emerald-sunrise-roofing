@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CtaStrip from '../components/CtaStrip.astro';
+---
+
+<BaseLayout
+  title="Project Gallery | Emerald Sunrise Roofing Federal Way WA"
+  description="Photos of roofing projects completed by Emerald Sunrise Roofing across Federal Way and South King County, WA."
+  canonical="https://emeraldsunriseroofing.netlify.app/gallery"
+>
+  <!-- Page hero -->
+  <section class="py-20 bg-esr-surface">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex items-center gap-3 mb-4">
+        <span class="border-t border-esr-green w-8 block"></span>
+        <span class="font-mono text-xs text-esr-green tracking-widest uppercase">Gallery</span>
+      </div>
+      <h1 class="font-display font-bold uppercase text-white text-5xl lg:text-6xl leading-tight mb-4">
+        Our Work
+      </h1>
+      <p class="font-body text-esr-gray-light text-lg max-w-xl">
+        Roofing projects completed across Federal Way and South King County.
+        Every job documented, every customer satisfied.
+      </p>
+    </div>
+  </section>
+
+  <!-- Photo grid -->
+  <section class="py-16 bg-esr-bg">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {[...Array(15)].map((_, i) => {
+          const num = String(i + 1).padStart(2, '0');
+          return (
+            <div class="relative overflow-hidden border-l-2 border-esr-green group">
+              <img
+                src={`/images/esr_${num}.webp`}
+                alt={`Roofing project by Emerald Sunrise Roofing — Federal Way, WA`}
+                class="w-full aspect-[4/3] object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-300"
+              />
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <CtaStrip
+    headline="Like What You See?"
+    subtext="Get a free estimate — we'll show you what we can do for your roof."
+    buttonText="GET FREE ESTIMATE"
+    buttonHref="/estimate"
+  />
+</BaseLayout>

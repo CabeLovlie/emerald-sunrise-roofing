@@ -3,7 +3,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import HeroSection from '../components/HeroSection.astro';
 import TrustBar from '../components/TrustBar.astro';
 import ServiceCard from '../components/ServiceCard.astro';
-import ReviewCard from '../components/ReviewCard.astro';
 import CtaStrip from '../components/CtaStrip.astro';
 import { BadgeCheck } from '@lucide/astro';
 ---
@@ -56,6 +55,57 @@ import { BadgeCheck } from '@lucide/astro';
     </div>
   </section>
 
+  <!-- Projects Preview -->
+  <section class="py-20 bg-esr-surface-alt">
+    <div class="max-w-6xl mx-auto px-6">
+
+      <div class="flex items-center gap-3 mb-6">
+        <span class="border-t border-esr-green w-8 block"></span>
+        <span class="font-mono text-xs text-esr-green tracking-widest uppercase">
+          Recent Work
+        </span>
+      </div>
+
+      <h2 class="font-display font-bold uppercase text-white text-4xl lg:text-5xl leading-tight mb-10">
+        Projects Across South King County
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="relative overflow-hidden border-l-2 border-esr-green group">
+          <img src="/images/esr_01.webp"
+            alt="Roofing project by Emerald Sunrise Roofing — Federal Way, WA"
+            class="w-full aspect-[4/3] object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-300" />
+          <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-esr-bg to-transparent p-4">
+            <span class="font-mono text-xs text-esr-gray-mid">Federal Way, WA</span>
+          </div>
+        </div>
+        <div class="relative overflow-hidden border-l-2 border-esr-green group">
+          <img src="/images/esr_05.webp"
+            alt="Roofing project by Emerald Sunrise Roofing — South King County"
+            class="w-full aspect-[4/3] object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-300" />
+          <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-esr-bg to-transparent p-4">
+            <span class="font-mono text-xs text-esr-gray-mid">South King County</span>
+          </div>
+        </div>
+        <div class="relative overflow-hidden border-l-2 border-esr-green group">
+          <img src="/images/esr_09.webp"
+            alt="Roofing project by Emerald Sunrise Roofing — Auburn, WA"
+            class="w-full aspect-[4/3] object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-300" />
+          <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-esr-bg to-transparent p-4">
+            <span class="font-mono text-xs text-esr-gray-mid">Auburn, WA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8">
+        <a href="/gallery" class="font-body text-esr-green text-sm hover:text-esr-green-light transition-colors">
+          See all projects &rarr;
+        </a>
+      </div>
+
+    </div>
+  </section>
+
   <!-- Video Inspection Callout -->
   <section class="py-20 bg-esr-surface-alt">
     <div class="max-w-6xl mx-auto px-6">
@@ -105,40 +155,120 @@ import { BadgeCheck } from '@lucide/astro';
     </div>
   </section>
 
-  <!-- Reviews Preview -->
+  <!-- About Alvaro -->
+  <section class="py-20 bg-esr-surface">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+        <!-- Left: copy -->
+        <div>
+          <div class="flex items-center gap-3 mb-6">
+            <span class="border-t border-esr-green w-8 block"></span>
+            <span class="font-mono text-xs text-esr-green tracking-widest uppercase">About</span>
+          </div>
+          <h2 class="font-display font-bold uppercase text-white text-4xl lg:text-5xl leading-tight mb-6">
+            Roofing Federal Way<br>Since 2017
+          </h2>
+          <p class="font-body text-esr-gray-light text-base leading-relaxed mb-4">
+            Emerald Sunrise Roofing has proudly served the greater Seattle area
+            since 2017 — offering expert roof installation, repair, and
+            comprehensive roofing solutions for homeowners across South King County.
+          </p>
+          <p class="font-body text-esr-gray-light text-base leading-relaxed mb-4">
+            Owner Alvaro built this company on a simple principle: show the customer
+            everything. That's why every job starts with a full video inspection —
+            no vague estimates, no pressure, no surprises. Just honest work at a
+            fair price.
+          </p>
+          <p class="font-body text-esr-gray-light text-base leading-relaxed mb-8">
+            Licensed, insured, and proud to be Federal Way's trusted roofer.
+          </p>
+          <a href="/estimate"
+            class="inline-block bg-esr-green text-white font-display font-bold uppercase tracking-wider px-8 py-4 rounded-none hover:bg-esr-green-light transition-colors text-sm">
+            Get Your Free Estimate
+          </a>
+        </div>
+
+        <!-- Right: stat block -->
+        <div class="flex flex-col gap-0 border border-esr-gray-dark">
+          <div class="p-8 border-b border-esr-gray-dark">
+            <div class="font-display font-bold text-esr-green text-6xl leading-none">8+</div>
+            <div class="font-mono text-xs text-esr-gray-mid tracking-widest uppercase mt-2">
+              Years Serving South King County
+            </div>
+          </div>
+          <div class="p-8 border-b border-esr-gray-dark">
+            <div class="font-display font-bold text-esr-green text-6xl leading-none">19</div>
+            <div class="font-mono text-xs text-esr-gray-mid tracking-widest uppercase mt-2">
+              Five-Star Google Reviews
+            </div>
+          </div>
+          <div class="p-8">
+            <div class="font-display font-bold text-esr-green text-6xl leading-none">100%</div>
+            <div class="font-mono text-xs text-esr-gray-mid tracking-widest uppercase mt-2">
+              Video-Documented Inspections
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Statement Block -->
   <section class="py-20 bg-esr-bg">
     <div class="max-w-6xl mx-auto px-6">
-      <div class="mb-12">
-        <div class="flex items-center gap-3 mb-4">
-          <span class="block w-8 border-t border-esr-green"></span>
-          <span class="font-mono text-xs text-esr-green tracking-widest uppercase">What Customers Say</span>
+
+      <!-- Eyebrow -->
+      <div class="flex items-center gap-3 mb-6">
+        <span class="border-t border-esr-green w-8 block"></span>
+        <span class="font-mono text-xs text-esr-green tracking-widest uppercase">
+          What Customers Say
+        </span>
+      </div>
+
+      <!-- Statement block -->
+      <div class="flex flex-col lg:flex-row items-start lg:items-center gap-12">
+
+        <!-- Left: big number -->
+        <div class="flex-shrink-0 text-center lg:text-left">
+          <div class="font-display font-bold text-esr-green leading-none"
+            style="font-size: clamp(80px, 12vw, 140px);">19</div>
+          <div class="flex justify-center lg:justify-start gap-0.5 mt-1">
+            <span class="text-esr-gold text-2xl">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <div class="font-mono text-xs text-esr-gray-mid tracking-widest uppercase mt-2">
+            Five-Star Google Reviews
+          </div>
         </div>
-        <h2 class="font-display font-bold uppercase text-white text-4xl lg:text-5xl mb-4">
-          19 Five-Star Reviews
-        </h2>
+
+        <!-- Vertical divider (desktop only) -->
+        <div class="hidden lg:block w-px h-32 bg-esr-gray-dark flex-shrink-0"></div>
+
+        <!-- Right: pull quote -->
+        <div class="border-l-2 border-esr-green pl-8 flex-1">
+          <p class="font-body text-esr-gray-light text-xl leading-relaxed italic mb-6">
+            "Alvaro/Emerald Sunrise Roofing is definitely a dying breed of
+            contractors: a combination of quality, integrity, impeccable
+            customer service and excellent price. His crew was prompt, fast,
+            and left everything clean."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-px bg-esr-green"></div>
+            <span class="font-body font-semibold text-white text-sm">Google User</span>
+            <span class="font-mono text-xs text-esr-gray-mid">April 2026</span>
+          </div>
+        </div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-        <ReviewCard
-          name="Google User"
-          text="Alvaro/Emerald Sunrise Roofing is definitely a dying breed of contractors: a combination of quality, integrity, impeccable customer service and excellent price. His crew was prompt, fast, and left everything clean."
-          date="April 2026"
-        />
-        <ReviewCard
-          name="Federal Way Homeowner"
-          text="Emerald Sunrise Roofing was fast, professional, and affordable! My roof was replaced in a day, and I couldn't be happier!"
-          date="2025"
-        />
-        <ReviewCard
-          name="Federal Way Homeowner"
-          text="Their video inspection helped me understand exactly what my roof needed. Clear, honest, no pressure. Would absolutely recommend."
-          date="2025"
-        />
+      <!-- Link -->
+      <div class="mt-10">
+        <a href="/reviews"
+          class="font-body text-esr-green text-sm hover:text-esr-green-light transition-colors">
+          Read all 19 reviews &rarr;
+        </a>
       </div>
 
-      <a href="/reviews" class="font-body text-sm font-medium text-esr-green hover:text-esr-green-light transition-colors">
-        Read all 19 reviews &rarr;
-      </a>
     </div>
   </section>
 
